@@ -1,8 +1,8 @@
-# 🛒 Pepperfry Automation Testing Project
+# 🚀 Pepperfry Automation Testing Framework
 
 ## 📌 Overview
-This project automates the Pepperfry website using Selenium WebDriver with Java.  
-It covers basic user interactions like homepage validation and navigation using Page Object Model (POM).
+This project automates key user interactions on the Pepperfry website using Selenium WebDriver with Java.  
+It follows the Page Object Model (POM) design pattern to ensure maintainability and scalability.
 
 ---
 
@@ -15,53 +15,65 @@ It covers basic user interactions like homepage validation and navigation using 
 
 ---
 
-## 📂 Framework Structure
-base → Driver setup  
-pages → Page classes (HomePage, ProductListingPage, etc.)  
-tests → Test classes  
-utils → Utility classes (Waits, Config, Screenshots)
+## 📂 Framework Design
+The project is structured using Page Object Model:
+
+- **base** → WebDriver initialization (BaseTest)  
+- **pages** → Page classes (HomePage, ProductListingPage, etc.)  
+- **tests** → Test classes (TestNG)  
+- **utils** → Utility classes (Waits, Config, Screenshots)  
 
 ---
 
-## 🧪 Test Cases Implemented
+## 🧪 Test Scenarios Covered
 
-### ✅ Test Case 1: Verify Homepage Loads
-- Launch website  
-- Handle popup  
+### ✅ Homepage Load Validation
+- Launch application  
+- Handle dynamic popups  
 - Validate page title  
 
-**Result:** Passed ✅
+**Status:** Passed ✔
 
 ---
 
-### ❌ Test Case 2: Verify Navigation to Furniture
+### ❌ Category Navigation Validation
 - Handle popup  
-- Click Furniture menu  
+- Navigate to Furniture category  
 - Validate navigation  
 
-**Result:** Failed ❌ (Due to dynamic URL behavior)
+**Status:** Failed ✖  
+**Reason:** Application uses dynamic URLs, making URL-based validation unreliable.
 
 ---
 
-## ⚠️ Challenges Faced
+## ⚠️ Challenges
 - Dynamic login popups  
-- Hover-based navigation  
-- Unstable URL for validation  
+- Hover-based navigation menus  
+- Dynamic URLs affecting assertions  
 
 ---
 
 ## 💡 Improvements
 - Replace URL validation with UI element validation  
-- Add more test coverage (filters, cart, product validation)
+- Add test scenarios for filters, product details, and cart validation  
+- Integrate reporting (Extent Reports)
 
 ---
 
-## ▶️ How to Run
-1. Clone the repo  
-2. Open in IntelliJ  
+## ▶️ Execution Steps
+1. Clone the repository  
+2. Import as Maven project in IntelliJ  
 3. Run `testng.xml`  
 
 ---
 
-## 📌 Author
+## 📌 Key Highlights
+- Implemented Page Object Model (POM)  
+- Used Explicit Waits for dynamic elements  
+- Handled popups using multiple strategies  
+- Designed scalable automation framework  
+
+---
+
+## 👩‍💻 Author
 Shreya
